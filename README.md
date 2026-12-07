@@ -8,7 +8,7 @@ I’m looking for a remote frontend or full-stack role. Outside of work, I enjoy
 
 <!-- Random Words About Me Banner -->
 <p align="center"> 
-  <a><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;duration=2800&amp;pause=1600&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=460&amp;lines=I%20build%20web%20interfaces%20with%20React;I%20develop%20APIs%20with%20Node.js;I%20run%20background%20jobs%20on%20AWS" alt="Typing SVG" />
+  <a><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;duration=2800&amp;pause=1600&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=460&amp;lines=Frontend%20%26%20Full-Stack%20Developer;React%2C%20Next.js%20%26%20TypeScript;Node.js%2C%20PostgreSQL%20%26%20AWS" alt="Typing SVG" />
   </a>
 </p>
 
