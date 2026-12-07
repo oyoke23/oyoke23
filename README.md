@@ -8,7 +8,7 @@ I’m looking for a remote frontend or full-stack role. Outside of work, I enjoy
 
 <!-- Random Words About Me Banner -->
 <p align="center"> 
-  <a><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;duration=2800&amp;pause=1600&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=460&amp;lines=Frontend%20%26%20Full-Stack%20Developer;React%2C%20Next.js%20%26%20TypeScript;Node.js%2C%20PostgreSQL%20%26%20AWS" alt="Typing SVG" />
+  <a><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=2800&amp;pause=1600&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=580&amp;lines=Make%20it%20work%2C%20then%20make%20it%20clear.;Start%20with%20the%20problem.%20Keep%20the%20solution%20simple.;Read%20the%20code%20before%20you%20change%20it.;Write%20code%20someone%20else%20can%20maintain.;Build%20a%20small%20version.%20See%20how%20people%20use%20it.;Make%20the%20common%20case%20easy.;Leave%20the%20code%20a%20little%20clearer%20than%20you%20found%20it." alt="Typing SVG" />
   </a>
 </p>
 
