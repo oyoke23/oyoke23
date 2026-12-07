@@ -1,9 +1,10 @@
-<h1 align="center"> Hi! I'm Kevin <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="28px" alt="hi"></h1>
+<h3 align="center"> Hi! I'm Kevin <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="28px" alt="hi"></h3>
 
-<!-- Initial description -->
-I’m a full-stack developer from Reus, Spain. I work mostly with React, Next.js and TypeScript. I co-founded Ploot and built the web app behind it, which grew to over 3,500 users. Outside of coding, I’m into gaming 🎮
+## About Me
 
-<br>
+I’m a full-stack developer based in Reus, Spain. I work mostly with React, Next.js and TypeScript. I like working on both sides of a feature, from the interface people use to the code that runs behind it.
+
+I’m looking for a remote frontend or full-stack role. Outside of work, I enjoy video games.
 
 <!-- Random Words About Me Banner -->
 <p align="center"> 
@@ -11,40 +12,28 @@ I’m a full-stack developer from Reus, Spain. I work mostly with React, Next.js
   </a>
 </p>
 
+## Professional Experience
 
-<!-- About Me -->
-<h2 style="display: inline-block">About Me</h2>
+### Ploot · Co-founder & CTO (Oct 2024 – Jul 2026)
 
-- 👨🏻‍💻 I build web apps with `React`, `Next.js` and `TypeScript`.
-- 🌍 I’m looking for a remote `frontend` or `full-stack` role from Spain.
-- 📚 On the backend, I work with `Node.js`, `PostgreSQL` and `AWS`.
-- 🎮 I contributed to [Rank Party](https://github.com/kakxem/rank-party), including its [voting logic and interface](https://github.com/kakxem/rank-party/commit/15eec7cb72c613c4ae0bedbcc6735cc4348250c0).
-- 🌟 Ever enthusiastic to `acquire new knowledge` and tackle `fresh challenges`.
-- 🌐 Excited about creating good experiences across `multiple platforms`.
+I led development of a B2B SaaS platform for creating and managing LinkedIn content that reached over 3,500 users. I built the core web app with React, Next.js and TypeScript, coordinated development and reviewed code. I built AI features that turned customers’ documents, interviews and audio into personalized posts using retrieval and semantic search with PostgreSQL and pgvector. I also built background jobs on AWS and implemented subscription billing with Stripe.
 
-<!-- Technologies That I Know -->
-<h2 style="display: inline-block">Technologies That I Know👨🏻‍💻</h2>
+## Main stack
 
-<!-- icons -->
+<p align="center"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,postgres,prisma,aws,docker,git,vercel,tailwind&amp;perline=6" alt="React, Next.js, TypeScript, JavaScript, Node.js, PostgreSQL, Prisma, AWS, Docker, Git, Vercel and Tailwind CSS"></a></p>
+
+### Other experience
+
+**Web development** · TanStack Query, REST APIs and Stripe billing
+
+**Search and applied AI** · LLM integration, RAG, embeddings and pgvector
+
+**Android and testing** · Kotlin, Java, Firebase, Espresso and UI Automator
+
+## Get in touch
+
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=anaconda,androidstudio,arch,arduino,aws,bash,bun,cloudflare,css,discord,docker,eclipse,figma,firebase,git,github,gitlab,gmail,gradle,graphql,html,instagram,java,js,kotlin,linkedin,linux,mongodb,mysql,nextjs,nodejs,notion,npm,obsidian,ps,php,pnpm,postgres,postman,powershell,prisma,py,raspberrypi,react,supabase,svg,tailwind,twitter,ts,ubuntu,vercel,visualstudio,vscode,vscodium,windows,wordpress&perline=14" />
-  </a>
-</p>
-
-
-<!-- Connect with me -->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Connect With Me🤝</h2></summary>
-  </ul>
-</div>
-
-<!--icons and links-->
-<p align="center">
-<a href="https://www.linkedin.com/in/kevin-llaberia-sanchez/"><img src="https://img.shields.io/badge/-Kevin%20Llaberia%20Sanchez-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:oyokedev@gmail.com"><img src="https://img.shields.io/badge/-oyokedev@gmail.com-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
-<a href="https://www.instagram.com/kevin_llaberia/"><img src="https://img.shields.io/badge/-@kevin__llaberia-E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
-</p>
-  
+<a href="https://www.linkedin.com/in/kevin-llaberia-sanchez/"><img src="assets/linkedin.svg" alt="LinkedIn"></a>
+<a href="mailto:oyokedev@gmail.com"><img src="assets/email.svg" alt="Email"></a>
+<a href="https://oyoke.dev/"><img src="assets/website.svg" alt="oyoke.dev"></a>
 </p>
