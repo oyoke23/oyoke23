@@ -1,7 +1,7 @@
 <h1 align="center"> Hi! I'm Kevin <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="28px" alt="hi"></h1>
 
 <!-- Initial description -->
-I'm a passionate Software Developer 💻 with a deep love for technology 🌐 and a big interest in gaming 🎮. My objective is to craft user-centric experiences and foster innovation across diverse platforms 🚀, making the digital realm a better place for everyone.
+I’m a full-stack developer from Reus, Spain. I work mostly with React, Next.js and TypeScript. I co-founded Ploot and built the web app behind it, which grew to over 3,500 users. Outside of coding, I’m into gaming 🎮
 
 <br>
 
@@ -15,10 +15,10 @@ I'm a passionate Software Developer 💻 with a deep love for technology 🌐 an
 <!-- About Me -->
 <h2 style="display: inline-block">About Me</h2>
 
-- 👨🏻‍💻 Embarking on my journey as a `Junior Developer`.
-- 🤔 On the lookout for `Job Oportunity`.
-- 📚 Diving into `React`.
-- 🌱 Advancing my `English (C1-C2)` proficiency.
+- 👨🏻‍💻 I build web apps with `React`, `Next.js` and `TypeScript`.
+- 🌍 I’m looking for a remote `frontend` or `full-stack` role from Spain.
+- 📚 On the backend, I work with `Node.js`, `PostgreSQL` and `AWS`.
+- 🎮 I contributed to [Rank Party](https://github.com/kakxem/rank-party), including its [voting logic and interface](https://github.com/kakxem/rank-party/commit/15eec7cb72c613c4ae0bedbcc6735cc4348250c0).
 - 🌟 Ever enthusiastic to `acquire new knowledge` and tackle `fresh challenges`.
 - 🌐 Excited about creating good experiences across `multiple platforms`.
 
@@ -42,7 +42,7 @@ I'm a passionate Software Developer 💻 with a deep love for technology 🌐 an
 
 <!--icons and links-->
 <p align="center">
-<a href="www.linkedin.com/in/kevin-llaberia-sanchez"><img src="https://img.shields.io/badge/-Kevin%20Llaberia%20Sanchez-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/kevin-llaberia-sanchez/"><img src="https://img.shields.io/badge/-Kevin%20Llaberia%20Sanchez-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
 <a href="mailto:oyokedev@gmail.com"><img src="https://img.shields.io/badge/-oyokedev@gmail.com-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
 <a href="https://www.instagram.com/kevin_llaberia/"><img src="https://img.shields.io/badge/-@kevin__llaberia-E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
 </p>
