@@ -1,4 +1,4 @@
-<h3 align="center"> Hi! I'm Kevin <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="28px" alt="hi"></h3>
+<p align="center"><img src="assets/sleek-header.svg" width="100%" alt="Kevin Llabería. Full-Stack Developer. Reus, Spain."></p>
 
 ## About Me
 
@@ -17,6 +17,15 @@ I’m looking for a remote frontend or full-stack role. Outside of work, I enjoy
 ### Ploot · Co-founder & CTO (Oct 2024 – Jul 2026)
 
 I led development of a B2B SaaS platform for creating and managing LinkedIn content that reached over 3,500 users. I built the core web app with React, Next.js and TypeScript, coordinated development and reviewed code. I built AI features that turned customers’ documents, interviews and audio into personalized posts using retrieval and semantic search with PostgreSQL and pgvector. I also built background jobs on AWS and implemented subscription billing with Stripe.
+
+<details>
+<summary>How semantic search worked</summary>
+
+Documents and interviews → Semantic search → Relevant excerpts → Draft post
+
+I implemented semantic search with PostgreSQL and pgvector to find relevant passages in each user's documents and interviews. Ploot used those passages as context to generate a personalized LinkedIn draft.
+
+</details>
 
 ## Main stack
 
